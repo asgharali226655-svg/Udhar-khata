@@ -1,0 +1,6 @@
+{
+  "name": "Smart Khata",
+  "description": "Digital credit ledger for Pakistani shopkeepers to track Udhaar, Jama, customer balances, WhatsApp statements, PDF exports, and backups in English and Urdu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

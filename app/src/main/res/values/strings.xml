@@ -1,0 +1,185 @@
+<resources>
+    <string name="app_name">Smart Khata</string>
+    <string name="default_shop_name">My Shop</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_customers">Customers</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Common -->
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="update">Update</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="confirm">Confirm</string>
+    <string name="close">Close</string>
+    <string name="search">Search</string>
+    <string name="clear">Clear</string>
+    <string name="back">Back</string>
+    <string name="ok">OK</string>
+    <string name="language_toggle_urdu">اردو</string>
+    <string name="language_toggle_english">EN</string>
+    <string name="currency_prefix">Rs</string>
+    <string name="currency_code">PKR</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_greeting">Welcome back</string>
+    <string name="net_receivable">Net Balance to Collect</string>
+    <string name="net_payable">Net Advance Payable</string>
+    <string name="all_accounts_settled">All accounts are settled</string>
+    <string name="stat_total_customers">Total Customers</string>
+    <string name="stat_total_udhaar">Total Credit (Udhaar)</string>
+    <string name="stat_total_jama">Payments Received (Jama)</string>
+    <string name="stat_to_collect">To Collect</string>
+    <string name="stat_advance">Advance</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="action_add_customer">Add Customer</string>
+    <string name="action_record_udhaar">Give Udhaar</string>
+    <string name="action_record_jama">Receive Jama</string>
+    <string name="top_pending_title">Pending Balances</string>
+    <string name="view_all">View All</string>
+    <string name="empty_dashboard_title">Start your digital Khata</string>
+    <string name="empty_dashboard_subtitle">Add your first customer to track Udhaar, Jama, and automatic PKR balances offline.</string>
+    <string name="add_first_customer">Add Your First Customer</string>
+
+    <!-- Customers List -->
+    <string name="customers_title">Customers</string>
+    <string name="search_customers_hint">Search by name or phone number</string>
+    <string name="filter_all">All</string>
+    <string name="filter_receivable">You\'ll Get</string>
+    <string name="filter_settled">Settled</string>
+    <string name="filter_advance">You\'ll Give</string>
+    <string name="empty_customers_title">No customers yet</string>
+    <string name="empty_customers_subtitle">Tap the button below to add a customer with name and phone number.</string>
+    <string name="no_search_results_title">No matching customers</string>
+    <string name="no_search_results_subtitle">Try searching with a different name or phone number.</string>
+    <string name="entries_count_single">1 entry</string>
+    <string name="entries_count_plural">%1$d entries</string>
+    <string name="no_entries_yet">No entries yet</string>
+    <string name="status_you_will_get">You\'ll get</string>
+    <string name="status_you_will_give">You\'ll give</string>
+    <string name="status_settled">Settled</string>
+
+    <!-- Add / Edit Customer -->
+    <string name="add_customer_title">Add Customer</string>
+    <string name="edit_customer_title">Edit Customer</string>
+    <string name="customer_name_label">Customer Name</string>
+    <string name="customer_name_hint">e.g. Muhammad Usman</string>
+    <string name="customer_phone_label">Phone Number</string>
+    <string name="customer_phone_hint">e.g. 0300-1234567</string>
+    <string name="error_name_required">Please enter customer name</string>
+    <string name="error_phone_invalid">Enter a valid phone number (7–15 digits)</string>
+    <string name="delete_customer_title">Delete Customer?</string>
+    <string name="delete_customer_message">This will permanently remove %1$s and all %2$d transaction records. This cannot be undone.</string>
+    <string name="customer_added_msg">Customer added</string>
+    <string name="customer_updated_msg">Customer updated</string>
+    <string name="customer_deleted_msg">Customer deleted</string>
+
+    <!-- Customer Detail / Ledger -->
+    <string name="ledger_title">Ledger</string>
+    <string name="btn_udhaar">Udhaar (Credit)</string>
+    <string name="btn_jama">Jama (Payment)</string>
+    <string name="udhaar_label">Udhaar</string>
+    <string name="jama_label">Jama</string>
+    <string name="balance_label">Balance</string>
+    <string name="running_balance_prefix">Bal: %1$s</string>
+    <string name="action_whatsapp">WhatsApp</string>
+    <string name="action_pdf">Export PDF</string>
+    <string name="action_call">Call</string>
+    <string name="action_more_options">More options</string>
+    <string name="transaction_history_title">Transaction History</string>
+    <string name="empty_transactions_title">No transactions yet</string>
+    <string name="empty_transactions_subtitle">Record an Udhaar (credit) or Jama (payment) below to calculate the balance automatically.</string>
+    <string name="pick_customer_title">Select Customer</string>
+    <string name="pick_customer_empty">Add a customer first to record an entry.</string>
+
+    <!-- Add / Edit Transaction -->
+    <string name="add_udhaar_title">Record Udhaar (Credit)</string>
+    <string name="add_jama_title">Record Jama (Payment)</string>
+    <string name="edit_entry_title">Edit Entry</string>
+    <string name="amount_label">Amount (PKR)</string>
+    <string name="amount_hint">0</string>
+    <string name="note_label">Details / Note (optional)</string>
+    <string name="note_hint">e.g. Grocery items, Cash received</string>
+    <string name="date_label">Date</string>
+    <string name="change_date">Change Date</string>
+    <string name="error_amount_invalid">Please enter a valid amount greater than 0</string>
+    <string name="entry_saved_msg">Entry saved</string>
+    <string name="entry_updated_msg">Entry updated</string>
+    <string name="entry_deleted_msg">Entry deleted</string>
+    <string name="confirm_edit_title">Save Changes?</string>
+    <string name="confirm_edit_message">Update this %1$s entry to %2$s?</string>
+    <string name="delete_entry_title">Delete Entry?</string>
+    <string name="delete_entry_message">Delete this %1$s entry of %2$s? The customer\'s balance will recalculate automatically.</string>
+    <string name="udhaar_helper">Customer took goods or money on credit</string>
+    <string name="jama_helper">Customer paid money back to you</string>
+
+    <!-- WhatsApp & PDF -->
+    <string name="whatsapp_unavailable">WhatsApp not found. Opening share menu.</string>
+    <string name="pdf_generated_msg">PDF statement ready</string>
+    <string name="pdf_error_msg">Could not create PDF statement</string>
+    <string name="pdf_save_title">Save PDF Statement</string>
+    <string name="pdf_share_title">Share PDF Statement</string>
+    <string name="pdf_options_title">Export PDF Statement</string>
+    <string name="pdf_option_share">Share via Apps / WhatsApp</string>
+    <string name="pdf_option_save">Save to Device Storage</string>
+    <string name="statement_header">ACCOUNT STATEMENT</string>
+    <string name="statement_customer">Customer</string>
+    <string name="statement_phone">Phone</string>
+    <string name="statement_generated_on">Generated on</string>
+    <string name="statement_total_udhaar">Total Udhaar</string>
+    <string name="statement_total_jama">Total Jama</string>
+    <string name="statement_balance">Outstanding Balance</string>
+    <string name="statement_table_date">Date</string>
+    <string name="statement_table_note">Details</string>
+    <string name="statement_table_udhaar">Udhaar</string>
+    <string name="statement_table_jama">Jama</string>
+    <string name="statement_table_balance">Balance</string>
+    <string name="statement_footer">Generated with Smart Khata</string>
+    <string name="statement_greeting">Assalam-o-Alaikum %1$s,</string>
+    <string name="statement_from">Statement from %1$s</string>
+    <string name="statement_recent_entries">Recent Entries</string>
+    <string name="statement_no_note">-</string>
+    <string name="statement_page_of">Page %1$d of %2$d</string>
+
+    <!-- Settings / Backup & Restore -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_shop_section">Shop Profile</string>
+    <string name="settings_shop_name">Shop Name</string>
+    <string name="settings_shop_name_desc">Shown on WhatsApp messages and PDF statements</string>
+    <string name="edit_shop_name_title">Edit Shop Name</string>
+    <string name="settings_language_section">Language / زبان</string>
+    <string name="language_english">English</string>
+    <string name="language_urdu">اردو (Urdu)</string>
+    <string name="language_english_sub">Left-to-right layout</string>
+    <string name="language_urdu_sub">دائیں سے بائیں ترتیب</string>
+    <string name="settings_backup_section">Backup &amp; Restore</string>
+    <string name="settings_backup_summary">%1$d customers · %2$d transactions stored locally</string>
+    <string name="settings_last_backup">Last backup: %1$s</string>
+    <string name="settings_never_backed_up">No backup created yet</string>
+    <string name="btn_backup_save">Save Backup File</string>
+    <string name="btn_backup_share">Share Backup File</string>
+    <string name="btn_restore">Restore from Backup</string>
+    <string name="backup_saved_msg">Backup saved successfully</string>
+    <string name="backup_error_msg">Could not create backup file</string>
+    <string name="restore_invalid_msg">Invalid backup file. Please select a Smart Khata JSON backup.</string>
+    <string name="restore_confirm_title">Restore Backup?</string>
+    <string name="restore_confirm_message">Found %1$d customers and %2$d transactions (from %3$s).\n\nReplace clears current records before restoring. Merge adds new records while keeping existing ones.</string>
+    <string name="restore_replace">Replace All</string>
+    <string name="restore_merge">Merge</string>
+    <string name="restore_success_msg">Restored %1$d customers and %2$d entries</string>
+    <string name="settings_data_section">Data Safety</string>
+    <string name="btn_clear_all_data">Clear All Records</string>
+    <string name="clear_all_title">Clear All Data?</string>
+    <string name="clear_all_message">This will delete ALL customers and ALL transactions stored on this phone. Please create a backup first.</string>
+    <string name="all_data_cleared_msg">All records cleared</string>
+    <string name="settings_about_section">About</string>
+    <string name="settings_about_desc">All records are saved offline on this device in PKR. Create backups regularly to keep your khata safe.</string>
+    <string name="settings_version">Version 1.0</string>
+    <string name="invalid_phone_for_call">Cannot place call: phone number unavailable</string>
+    <string name="pdf_saved_device_msg">PDF saved to device</string>
+    <string name="cd_empty_ledger">Empty ledger illustration</string>
+    <string name="cd_customer_avatar">Customer avatar for %1$s</string>
+</resources>

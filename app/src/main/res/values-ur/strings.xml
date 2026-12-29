@@ -1,0 +1,185 @@
+<resources>
+    <string name="app_name">سمارٹ کھاتہ</string>
+    <string name="default_shop_name">میری دکان</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">ڈیش بورڈ</string>
+    <string name="nav_customers">گاہک</string>
+    <string name="nav_settings">سیٹنگز</string>
+
+    <!-- Common -->
+    <string name="cancel">منسوخ کریں</string>
+    <string name="save">محفوظ کریں</string>
+    <string name="update">اپ ڈیٹ کریں</string>
+    <string name="delete">حذف کریں</string>
+    <string name="edit">ترمیم کریں</string>
+    <string name="confirm">تصدیق کریں</string>
+    <string name="close">بند کریں</string>
+    <string name="search">تلاش کریں</string>
+    <string name="clear">صاف کریں</string>
+    <string name="back">واپس</string>
+    <string name="ok">ٹھیک ہے</string>
+    <string name="language_toggle_urdu">اردو</string>
+    <string name="language_toggle_english">EN</string>
+    <string name="currency_prefix">روپے</string>
+    <string name="currency_code">PKR</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_greeting">خوش آمدید</string>
+    <string name="net_receivable">کل وصول طلب رقم</string>
+    <string name="net_payable">کل قابلِ واپسی پیشگی</string>
+    <string name="all_accounts_settled">تمام کھاتے برابر ہیں</string>
+    <string name="stat_total_customers">کل گاہک</string>
+    <string name="stat_total_udhaar">کل ادھار</string>
+    <string name="stat_total_jama">وصول شدہ جمع</string>
+    <string name="stat_to_collect">لینے ہیں</string>
+    <string name="stat_advance">دینے ہیں</string>
+    <string name="quick_actions">فوری عمل</string>
+    <string name="action_add_customer">گاہک شامل کریں</string>
+    <string name="action_record_udhaar">ادھار درج کریں</string>
+    <string name="action_record_jama">جمع درج کریں</string>
+    <string name="top_pending_title">باقی کھاتے</string>
+    <string name="view_all">سب دیکھیں</string>
+    <string name="empty_dashboard_title">اپنا ڈیجیٹل کھاتہ شروع کریں</string>
+    <string name="empty_dashboard_subtitle">ادھار، جمع اور خودکار روپے بیلنس محفوظ رکھنے کے لیے اپنا پہلا گاہک شامل کریں۔</string>
+    <string name="add_first_customer">پہلا گاہک شامل کریں</string>
+
+    <!-- Customers List -->
+    <string name="customers_title">گاہک</string>
+    <string name="search_customers_hint">نام یا فون نمبر سے تلاش کریں</string>
+    <string name="filter_all">سب</string>
+    <string name="filter_receivable">لینے ہیں</string>
+    <string name="filter_settled">برابر</string>
+    <string name="filter_advance">دینے ہیں</string>
+    <string name="empty_customers_title">ابھی کوئی گاہک نہیں</string>
+    <string name="empty_customers_subtitle">نام اور فون نمبر کے ساتھ گاہک شامل کرنے کے لیے نیچے بٹن دبائیں۔</string>
+    <string name="no_search_results_title">کوئی گاہک نہیں ملا</string>
+    <string name="no_search_results_subtitle">کسی اور نام یا فون نمبر سے تلاش کریں۔</string>
+    <string name="entries_count_single">1 اندراج</string>
+    <string name="entries_count_plural">%1$d اندراجات</string>
+    <string name="no_entries_yet">ابھی کوئی اندراج نہیں</string>
+    <string name="status_you_will_get">لینے ہیں</string>
+    <string name="status_you_will_give">دینے ہیں</string>
+    <string name="status_settled">حساب برابر</string>
+
+    <!-- Add / Edit Customer -->
+    <string name="add_customer_title">نیا گاہک شامل کریں</string>
+    <string name="edit_customer_title">گاہک میں ترمیم</string>
+    <string name="customer_name_label">گاہک کا نام</string>
+    <string name="customer_name_hint">مثلاً محمد عثمان</string>
+    <string name="customer_phone_label">فون نمبر</string>
+    <string name="customer_phone_hint">مثلاً 0300-1234567</string>
+    <string name="error_name_required">براہ کرم گاہک کا نام درج کریں</string>
+    <string name="error_phone_invalid">درست فون نمبر درج کریں (7 سے 15 ہندسے)</string>
+    <string name="delete_customer_title">گاہک حذف کریں؟</string>
+    <string name="delete_customer_message">%1$s اور اس کے تمام %2$d اندراجات مستقل طور پر حذف ہو جائیں گے۔ یہ عمل واپس نہیں ہو سکتا۔</string>
+    <string name="customer_added_msg">گاہک شامل ہو گیا</string>
+    <string name="customer_updated_msg">گاہک اپ ڈیٹ ہو گیا</string>
+    <string name="customer_deleted_msg">گاہک حذف ہو گیا</string>
+
+    <!-- Customer Detail / Ledger -->
+    <string name="ledger_title">کھاتہ</string>
+    <string name="btn_udhaar">ادھار</string>
+    <string name="btn_jama">جمع</string>
+    <string name="udhaar_label">ادھار</string>
+    <string name="jama_label">جمع</string>
+    <string name="balance_label">بقایا</string>
+    <string name="running_balance_prefix">بقایا: %1$s</string>
+    <string name="action_whatsapp">واٹس ایپ</string>
+    <string name="action_pdf">پی ڈی ایف</string>
+    <string name="action_call">کال</string>
+    <string name="action_more_options">مزید اختیارات</string>
+    <string name="transaction_history_title">لین دین کی تفصیل</string>
+    <string name="empty_transactions_title">ابھی کوئی لین دین نہیں</string>
+    <string name="empty_transactions_subtitle">خودکار بیلنس کے لیے نیچے ادھار یا جمع کا اندراج کریں۔</string>
+    <string name="pick_customer_title">گاہک منتخب کریں</string>
+    <string name="pick_customer_empty">اندراج کے لیے پہلے کوئی گاہک شامل کریں۔</string>
+
+    <!-- Add / Edit Transaction -->
+    <string name="add_udhaar_title">ادھار درج کریں</string>
+    <string name="add_jama_title">جمع درج کریں</string>
+    <string name="edit_entry_title">اندراج میں ترمیم</string>
+    <string name="amount_label">رقم (PKR)</string>
+    <string name="amount_hint">0</string>
+    <string name="note_label">تفصیل / نوٹ (اختیاری)</string>
+    <string name="note_hint">مثلاً راشن، نقد ادائیگی</string>
+    <string name="date_label">تاریخ</string>
+    <string name="change_date">تاریخ تبدیل کریں</string>
+    <string name="error_amount_invalid">براہ کرم صفر سے بڑی درست رقم درج کریں</string>
+    <string name="entry_saved_msg">اندراج محفوظ ہو گیا</string>
+    <string name="entry_updated_msg">اندراج اپ ڈیٹ ہو گیا</string>
+    <string name="entry_deleted_msg">اندراج حذف ہو گیا</string>
+    <string name="confirm_edit_title">تبدیلیاں محفوظ کریں؟</string>
+    <string name="confirm_edit_message">کیا اس %1$s اندراج کو %2$s میں اپ ڈیٹ کریں؟</string>
+    <string name="delete_entry_title">اندراج حذف کریں؟</string>
+    <string name="delete_entry_message">کیا %2$s کا یہ %1$s اندراج حذف کریں؟ بیلنس خود بخود اپ ڈیٹ ہو جائے گا۔</string>
+    <string name="udhaar_helper">گاہک نے ادھار سامان یا رقم لی</string>
+    <string name="jama_helper">گاہک نے رقم واپس جمع کرائی</string>
+
+    <!-- WhatsApp & PDF -->
+    <string name="whatsapp_unavailable">واٹس ایپ نہیں ملا، شیئر مینو کھولا جا رہا ہے۔</string>
+    <string name="pdf_generated_msg">پی ڈی ایف سٹیٹمنٹ تیار ہے</string>
+    <string name="pdf_error_msg">پی ڈی ایف نہیں بن سکا</string>
+    <string name="pdf_save_title">پی ڈی ایف محفوظ کریں</string>
+    <string name="pdf_share_title">پی ڈی ایف شیئر کریں</string>
+    <string name="pdf_options_title">پی ڈی ایف سٹیٹمنٹ</string>
+    <string name="pdf_option_share">ایپس / واٹس ایپ سے شیئر کریں</string>
+    <string name="pdf_option_save">فون میں محفوظ کریں</string>
+    <string name="statement_header">کھاتہ سٹیٹمنٹ</string>
+    <string name="statement_customer">گاہک</string>
+    <string name="statement_phone">فون</string>
+    <string name="statement_generated_on">تاریخ اجراء</string>
+    <string name="statement_total_udhaar">کل ادھار</string>
+    <string name="statement_total_jama">کل جمع</string>
+    <string name="statement_balance">بقایا بیلنس</string>
+    <string name="statement_table_date">تاریخ</string>
+    <string name="statement_table_note">تفصیل</string>
+    <string name="statement_table_udhaar">ادھار</string>
+    <string name="statement_table_jama">جمع</string>
+    <string name="statement_table_balance">بقایا</string>
+    <string name="statement_footer">سمارٹ کھاتہ سے تیار کردہ</string>
+    <string name="statement_greeting">السلام علیکم %1$s،</string>
+    <string name="statement_from">%1$s کی طرف سے کھاتہ تفصیل</string>
+    <string name="statement_recent_entries">حالیہ اندراجات</string>
+    <string name="statement_no_note">-</string>
+    <string name="statement_page_of">صفحہ %1$d از %2$d</string>
+
+    <!-- Settings / Backup & Restore -->
+    <string name="settings_title">سیٹنگز</string>
+    <string name="settings_shop_section">دکان کی معلومات</string>
+    <string name="settings_shop_name">دکان کا نام</string>
+    <string name="settings_shop_name_desc">واٹس ایپ اور پی ڈی ایف سٹیٹمنٹ پر دکھایا جائے گا</string>
+    <string name="edit_shop_name_title">دکان کا نام تبدیل کریں</string>
+    <string name="settings_language_section">زبان / Language</string>
+    <string name="language_english">English</string>
+    <string name="language_urdu">اردو</string>
+    <string name="language_english_sub">بائیں سے دائیں ترتیب</string>
+    <string name="language_urdu_sub">دائیں سے بائیں ترتیب</string>
+    <string name="settings_backup_section">بیک اپ اور بحالی</string>
+    <string name="settings_backup_summary">%1$d گاہک · %2$d اندراجات فون میں محفوظ</string>
+    <string name="settings_last_backup">آخری بیک اپ: %1$s</string>
+    <string name="settings_never_backed_up">ابھی تک کوئی بیک اپ نہیں بنا</string>
+    <string name="btn_backup_save">بیک اپ فائل محفوظ کریں</string>
+    <string name="btn_backup_share">بیک اپ فائل شیئر کریں</string>
+    <string name="btn_restore">بیک اپ سے بحال کریں</string>
+    <string name="backup_saved_msg">بیک اپ کامیابی سے محفوظ ہو گیا</string>
+    <string name="backup_error_msg">بیک اپ فائل نہیں بن سکی</string>
+    <string name="restore_invalid_msg">غلط بیک اپ فائل۔ براہ کرم سمارٹ کھاتہ JSON فائل منتخب کریں۔</string>
+    <string name="restore_confirm_title">بیک اپ بحال کریں؟</string>
+    <string name="restore_confirm_message">فائل میں %1$d گاہک اور %2$d اندراجات ملے (%3$s)۔\n\nتبدیل کریں موجودہ ڈیٹا ہٹا کر نیا ڈیٹا رکھے گا۔ ضم کریں نیا ڈیٹا موجودہ میں شامل کرے گا۔</string>
+    <string name="restore_replace">سب تبدیل کریں</string>
+    <string name="restore_merge">ضم کریں</string>
+    <string name="restore_success_msg">%1$d گاہک اور %2$d اندراجات بحال ہو گئے</string>
+    <string name="settings_data_section">ڈیٹا حفاظت</string>
+    <string name="btn_clear_all_data">تمام ریکارڈ صاف کریں</string>
+    <string name="clear_all_title">تمام ڈیٹا حذف کریں؟</string>
+    <string name="clear_all_message">اس فون میں محفوظ تمام گاہک اور لین دین حذف ہو جائیں گے۔ براہ کرم پہلے بیک اپ بنا لیں۔</string>
+    <string name="all_data_cleared_msg">تمام ریکارڈ حذف کر دیے گئے</string>
+    <string name="settings_about_section">تعارف</string>
+    <string name="settings_about_desc">تمام ریکارڈ PKR کرنسی میں اس فون پر محفوظ رہتے ہیں۔ ڈیٹا کی حفاظت کے لیے باقاعدگی سے بیک اپ بناتے رہیں۔</string>
+    <string name="settings_version">ورژن 1.0</string>
+    <string name="invalid_phone_for_call">کال نہیں ہو سکی: فون نمبر دستیاب نہیں</string>
+    <string name="pdf_saved_device_msg">پی ڈی ایف فون میں محفوظ ہو گیا</string>
+    <string name="cd_empty_ledger">خالی کھاتہ کی تصویر</string>
+    <string name="cd_customer_avatar">%1$s کا آئیکن</string>
+</resources>
